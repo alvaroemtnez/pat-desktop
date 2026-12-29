@@ -50,9 +50,7 @@ locally first.
    tools/build-flatpak.sh
    podman run --rm -v "$PWD:/src:Z" -w /src docker.io/library/golang:1-bookworm sh -c '
        apt-get update && apt-get install -y cmake ninja-build pkg-config zsync autotools-dev \
-           libasound2-dev libpulse-dev libudev-dev libusb-1.0-0-dev libboost-iostreams-dev \
-           libboost-filesystem-dev libboost-date-time-dev libboost-system-dev \
-           libboost-program-options-dev liblzma-dev libbz2-dev zlib1g-dev
+           libasound2-dev libpulse-dev libudev-dev libusb-1.0-0-dev
        git config --global --add safe.directory /src && tools/build-appimage.sh'
    flatpak install --user dist/Pat_Desktop-*.flatpak
    ```
@@ -132,11 +130,10 @@ joined by a second one, so it always merges cleanly. Read the upstream release
 notes it links, merge, and release as above. The Flatpak manifest is the only place they are pinned; the
 AppImage build reads the same pins.
 
-xara is discontinued upstream (November 2026) and built from our copy at
-<https://code.alvaroedo.io/alvaroemtnez/xara>, so the bot skips it. To move it to
-another tag or fork, edit its `url:` in the manifest and run
-`tools/update-modems.py xara TAG`, which also regenerates
-`xara-cargo-sources.json`.
+xara is built from XaraNext, our fork, at
+<https://code.alvaroedo.io/alvaroemtnez/XaraNext>, so the bot skips it. Push the
+new tag there first, then run `tools/update-modems.py xara TAG`, which also
+regenerates `xara-cargo-sources.json`.
 
 Each modem is built with the compilers of the GNOME SDK (Flatpak) and of
 Debian 12 (AppImage). A new release may need build flags changed in both the

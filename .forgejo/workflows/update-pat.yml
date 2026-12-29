@@ -7,7 +7,7 @@
 # instead of a second one being opened, so it always merges cleanly. Once it
 # is merged, a release is one run of the Prepare release workflow.
 #
-# xara is not checked: it is discontinued upstream and pinned by hand
+# xara is not checked: it comes from XaraNext, our fork, pinned by hand
 # (tools/update-modems.py).
 #
 # Pushes made with the automatic token do not trigger CI. To get CI on these

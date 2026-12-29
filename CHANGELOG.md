@@ -9,17 +9,16 @@ it bundles.
 
 ### Added
 
-- Bundled modems, started with Pat from *Menu → Modems*: ardopcf 1.0.4.1.3 (ARDOP), xara 0.1.3 with every mode (VARA HF and FM), Mercury 1.9.23 (VARA HF interface), Direwolf 1.8.1 (packet, AGWPE) and Hamlib 4.7.2's rigctld (rig control). Each listens where Pat's configuration expects it, with the sound card and PTT chosen in the dialog.
+- Bundled modems, started with Pat from *Menu → Modems*: ardopcf 1.0.4.1.3 (ARDOP), xara from XaraNext 1.4.0 (VARA HF and FM, always at full speed), Mercury 1.9.23 (VARA HF interface), Direwolf 1.8.1 (packet, AGWPE) and Hamlib 4.7.2's rigctld (rig control). Each listens where Pat's configuration expects it, with the sound card and PTT chosen in the dialog.
 - Flatpak and AppImage builds for aarch64 (64-bit ARM).
 - AppImage delta updates through Gear Lever or AppImageUpdate (`.zsync` files in each release).
 - Signed checksums: `SHA256SUMS.asc` (see docs/verifying.md).
-
-- VARA's 2027 waveform: xara now comes from XaraNext 1.3, which follows VARA HF 4.9.1 and VARA FM 4.4.1 onto their new waveform on 1 January 2027. Pat Desktop downloads VARA's official installers, takes only the tables xara needs (with the bundled innoextract; nothing is run) and restarts xara at New Year. If the download fails, *Get Tables…* takes installers you downloaded yourself. A banner warns while xara runs without them.
 
 ### Changed
 
 - Update Pat to v1.0.1.
 - xara is built with ALSA only, and only the modem itself is installed.
+- xara always uses VARA's normal waveform. The 1.0.0 betas followed the change VARA HF 4.9.1 and VARA FM 4.4.1 were to make on 1 January 2027; VARA has dropped it, so on that date they would have lost current VARA stations. The table download, the *Get Tables…* banner and the restart at New Year are gone, and innoextract is no longer bundled.
 - The Flatpak can use the sound server, for the modems' "System default" sound card.
 - The log window shows the modems' output too.
 
