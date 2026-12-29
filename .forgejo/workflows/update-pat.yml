@@ -36,7 +36,9 @@ jobs:
           git config --global user.email "noreply@invalid"
           git init -q .
           git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
-          git config http.extraHeader "Authorization: Basic $(printf 'x:%s' "$TOKEN" | base64 -w0)"
+          # Only for this server: the Re-pin step also runs git against GitHub,
+          # which rejects the token (and must not be sent it).
+          git config "http.${{ github.server_url }}/.extraHeader" "Authorization: Basic $(printf 'x:%s' "$TOKEN" | base64 -w0)"
           git fetch -q origin main
           git checkout -q -b upstream-updates FETCH_HEAD
 
