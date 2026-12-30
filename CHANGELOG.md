@@ -7,6 +7,8 @@ it bundles.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-30
+
 ### Added
 
 - Bundled modems, started with Pat from *Menu → Modems*: ardopcf 1.0.4.1.3 (ARDOP), xara from XaraNext 1.4.0 (VARA HF and FM, always at full speed), Mercury 1.9.23 (VARA HF interface), Direwolf 1.8.1 (packet, AGWPE) and Hamlib 4.7.2's rigctld (rig control). Each listens where Pat's configuration expects it, with the sound card and PTT chosen in the dialog.

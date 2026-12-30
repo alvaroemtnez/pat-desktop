@@ -95,6 +95,32 @@
   </content_rating>
 
   <releases>
+    <release version="1.0.0" date="2026-12-30">
+      <description>
+        <p>Added:</p>
+        <ul>
+          <li>Bundled modems, started with Pat from <em>Menu → Modems</em>: ardopcf 1.0.4.1.3 (ARDOP), xara from XaraNext 1.4.0 (VARA HF and FM, always at full speed), Mercury 1.9.23 (VARA HF interface), Direwolf 1.8.1 (packet, AGWPE) and Hamlib 4.7.2's rigctld (rig control). Each listens where Pat's configuration expects it, with the sound card and PTT chosen in the dialog.</li>
+          <li>Flatpak and AppImage builds for aarch64 (64-bit ARM).</li>
+          <li>AppImage delta updates through Gear Lever or AppImageUpdate (<code>.zsync</code> files in each release).</li>
+          <li>Signed checksums: <code>SHA256SUMS.asc</code> (see docs/verifying.md).</li>
+        </ul>
+        <p>Changed:</p>
+        <ul>
+          <li>xara is built with ALSA only, and only the modem itself is installed.</li>
+          <li>xara always uses VARA's normal waveform. The 1.0.0 betas followed the change VARA HF 4.9.1 and VARA FM 4.4.1 were to make on 1 January 2027; VARA has dropped it, so on that date they would have lost current VARA stations. The table download, the <em>Get Tables…</em> banner and the restart at New Year are gone, and innoextract is no longer bundled.</li>
+          <li>The Flatpak can use the sound server, for the modems' "System default" sound card.</li>
+          <li>The log window shows the modems' output too.</li>
+          <li>Update Pat to v1.1.0.</li>
+          <li>Update Mercury to v1.9.29.</li>
+        </ul>
+        <p>Fixed:</p>
+        <ul>
+          <li>The page's scrollbar starts below Pat's top bar instead of running up next to the window buttons.</li>
+          <li>The menu and window buttons are centred on Pat's top bar; they sat a few pixels too high.</li>
+          <li>The About dialog and the software centre listing name the developer.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-10-23">
       <description>
         <p>First release, bundling Pat 1.0.0.</p>
