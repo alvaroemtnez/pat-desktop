@@ -16,11 +16,12 @@ it bundles.
 
 ### Changed
 
-- Update Pat to v1.0.1.
 - xara is built with ALSA only, and only the modem itself is installed.
 - xara always uses VARA's normal waveform. The 1.0.0 betas followed the change VARA HF 4.9.1 and VARA FM 4.4.1 were to make on 1 January 2027; VARA has dropped it, so on that date they would have lost current VARA stations. The table download, the *Get Tables…* banner and the restart at New Year are gone, and innoextract is no longer bundled.
 - The Flatpak can use the sound server, for the modems' "System default" sound card.
 - The log window shows the modems' output too.
+- Update Pat to v1.1.0.
+- Update Mercury to v1.9.29.
 
 ### Fixed
 
