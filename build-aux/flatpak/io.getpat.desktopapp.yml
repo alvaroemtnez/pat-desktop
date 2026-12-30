@@ -75,8 +75,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/la5nta/pat.git
-        tag: v1.0.1
-        commit: 2ad31e8fc1f1748ac1b00cac9d88da54e3e0efe2
+        tag: v1.1.0
+        commit: 83966f5d19f38f71440b499b8bf8c5fb9c9a73bb
       - pat-go-vendor.json
 
   # Bundled modems and radio control. Each is the pristine upstream release,
@@ -169,8 +169,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Rhizomatica/mercury.git
-        tag: v1.9.23
-        commit: 09f258f84a0b69cb4d8556530a25822617ea17dd
+        tag: v1.9.29
+        commit: 43e752c6ff27018eda6687984cc3424a59e442b1
 
   # xara: a VARA-compatible HF and FM modem (clean-room, MIT), for Pat's
   # "varahf" and "varafm" transports, from XaraNext (our fork). ALSA only, as
